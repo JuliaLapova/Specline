@@ -5,7 +5,7 @@
 <h1 align="center">Specline</h1>
 
 <p align="center">
-  Локальное веб-приложение в стиле Linear для Spec-Driven Development:<br>
+  Локальное веб-приложение для Spec-Driven Development:<br>
   живые спецификации, задачи, Kanban-доска и MCP для AI-агентов.
 </p>
 
