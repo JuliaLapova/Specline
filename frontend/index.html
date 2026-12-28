@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+  <head>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("specline-theme");
+          document.documentElement.setAttribute(
+            "data-theme",
+            saved === "dark" ? "dark" : "light"
+          );
+        } catch (e) {}
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#5e6ad2" />
+    <meta
+      name="description"
+      content="Specline — локальное приложение в стиле Linear для Spec-Driven Development с MCP для AI-агентов."
+    />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>Specline</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
